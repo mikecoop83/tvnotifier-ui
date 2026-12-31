@@ -46,7 +46,7 @@
 		"#lib/*": "./src/lib/*"
 	},
 	"dependencies": {
-		"@prisma/client": "^5.22.0",
+		"@prisma/client": "^7.10.1",
 		"@skeletonlabs/skeleton-svelte": "^4.7.4",
 		"base64url": "^3.0.1",
 		"dayjs": "^1.11.19",
